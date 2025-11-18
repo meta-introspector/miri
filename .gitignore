@@ -14,3 +14,4 @@ tests/native-lib/libtestlib.so
 .auto-*
 
 /genmc/
+process-repo.log
